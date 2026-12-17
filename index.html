@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Sunflower Supernova Book Catalog</title>
+<!-- ========================= -->
+<!--   CAROUSEL BANNER STYLE   -->
+<!-- ========================= -->
+<style>
+  #sunflower-banner {
+    width: 100%;
+    height: 500px;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+  }
+
+  /* SHRUNK TO 80% */
+  #center-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 160px;      /* was 200 */
+    height: 160px;     /* was 200 */
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(218, 180, 80, 0.45);
+    z-index: 10;
+  }
+
+  #orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 380px;
+    height: 380px;
+    transform: translate(-50%, -50%);
+    animation: rotate 24s linear infinite;
+  }
+
+  /* SHRUNK TO 80% */
+  .book-carousel {
+    position: absolute;
+    width: 88px;       /* was 110 */
+    height: 120px;     /* was 150 */
+    transform-origin: center;
+    border-radius: 6px;
+    transition: filter 0.5s;
+  }
+
+  .book-carousel:hover {
+    filter: brightness(1.08);
+  }
+
+  @keyframes rotate {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to   { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+
+  /* ========================= */
+  /*     BOOK CATALOG STYLE    */
+  /* ========================= */
+
+  body {
+    font-family: Georgia, serif;
+    background-color: #faf7f2;
+    margin: 40px;
+    line-height: 1.6;
+  }
+
+  h1 {
+    color: #5a4632;
+    border-bottom: 2px solid #d8c7a8;
+    padding-bottom: 6px;
+  }
+
+  h2 {
+    color: #5a4632;
+    margin-top: 40px;
+  }
+
+  .book {
+    margin: 25px 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #e2d9c9;
+    border-radius: 8px;
+  }
+
+  .book img {
+    width: 200px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .amazon-link {
+    display: inline-block;
+    margin-top: 10px;
+    background: #c8e8d8;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #3a4a3f;
+    font-weight: bold;
+    border: 1px solid #a8d0c0;
+  }
+</style>
+</head>
+<body>
+<!-- ========================= -->
+<!--     CAROUSEL BANNER       -->
+<!-- ========================= -->
+<div id="sunflower-banner">
+<img id="center-logo" src="sunflower.jpg"/>
+<div id="orbit">
+<img class="book-carousel" src="corgis-to-color.jpg" style="top:0%; left:50%; transform:translate(-50%, -50%) rotate(0deg);"/>
+<img class="book-carousel" src="pele-to-color.jpeg" style="top:20%; left:90%; transform:translate(-50%, -50%) rotate(45deg);"/>
+<img class="book-carousel" src="jimmy-javelina.jpg" style="top:50%; left:100%; transform:translate(-50%, -50%) rotate(90deg);"/>
+<img class="book-carousel" src="mother-goose-again.jpg" style="top:80%; left:90%; transform:translate(-50%, -50%) rotate(135deg);"/>
+<img class="book-carousel" src="borders-of-wisdom.jpg" style="top:100%; left:50%; transform:translate(-50%, -50%) rotate(180deg);"/>
+<img class="book-carousel" src="women-artists.jpg" style="top:80%; left:10%; transform:translate(-50%, -50%) rotate(225deg);"/>
+<img class="book-carousel" src="presidents-and-their-borders.jpg" style="top:50%; left:0%; transform:translate(-50%, -50%) rotate(270deg);"/>
+<img class="book-carousel" src="creativity-borders.jpg" style="top:20%; left:10%; transform:translate(-50%, -50%) rotate(315deg);"/>
+</div>
+</div>
+<!-- ========================= -->
+<!--       BOOK CATALOG        -->
+<!-- ========================= -->
+<h1>Book Catalog</h1>
+<h2>Books</h2>
+<div class="book">
+<h3>Creativity Borders and Timeless Wisdom</h3>
+<img src="creativity-borders.jpg"/>
+<p>Creativity Borders and Timeless Wisdom is a curated anthology of philosophical borders, creative reflections, and timeless insights. Each page blends visual artistry with thoughtful commentary, offering readers a unique journey through creativity and meaning.</p>
+<a class="amazon-link" href="https://www.amazon.com/Creativity-Borders-Nancy-Braatelien-Rich/dp/B0G4WDV26P/ref=sr_1_1">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Borders of Wisdom</h3>
+<img src="borders-of-wisdom.jpg"/>
+<p>Borders of Wisdom: A Visual Philosophy Anthology presents a collection of borders inspired by great thinkers throughout history. Each border is paired with a reflection that invites readers to explore deeper truths and timeless ideas.</p>
+<a class="amazon-link" href="https://www.amazon.com/Borders-Wisdom-Visual-Philosophy-Anthology/dp/B0GGYLV2NQ/ref=sr_1_1">View on Amazon</a>
+</div>
+<div class="book">
+<h3>The American Presidents and Their Borders</h3>
+<img src="presidents-and-their-borders.jpg"/>
+<p>The American Presidents and Their Borders explores the historical, political, and symbolic borders associated with each U.S. president. This book blends art and history to create a unique visual narrative of leadership and legacy.</p>
+<a class="amazon-link" href="https://www.amazon.com/American-Presidents-Their-Borders-Historical/dp/B0GT4YBSJ9/ref=sr_1_1">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Incredible But Forgotten Women Artists</h3>
+<img src="women-artists.jpg"/>
+<p>This book brings twenty-eight Renaissance and Baroque women artists back into the spotlight. Through detailed biographies and beautiful illustrations, readers discover the extraordinary contributions of women who shaped art history.</p>
+<a class="amazon-link" href="https://www.amazon.com/Incredible-But-Forgotten-Women-Artists/dp/B0HF7QCT67/ref=sr_1_1">View on Amazon</a>
+</div>
+<h2>Children's Books</h2>
+<div class="book">
+<h3>Corgis to Color</h3>
+<img src="corgis-to-color.jpg"/>
+<p>Corgis to Color is packed with adorable corgi coloring scenes, puzzles, and fun activities for all ages. Perfect for dog lovers and creative kids.</p>
+<a class="amazon-link" href="https://www.amazon.com/dp/B0G2KNS6FM">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Cats to Color</h3>
+<img src="cats-to-color.jpg"/>
+<p>Cats to Color features playful cat illustrations, mazes, and creative challenges designed to entertain and inspire young artists.</p>
+<a class="amazon-link" href="https://www.amazon.com/dp/B0H416F1GM">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Pele to Color!</h3>
+<img src="pele-to-color.jpeg"/>
+<p>Pele to Color! invites children into a vibrant island world filled with tropical animals, ocean scenes, and imaginative adventures.</p>
+<a class="amazon-link" href="https://www.amazon.com/dp/B0GHN8BPL1">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Goddesses to Color</h3>
+<img src="goddesses-to-color.jpg"/>
+<p>Goddesses to Color introduces thirty-one mythological goddesses from cultures around the world. Each illustration is paired with a short description to inspire learning and creativity.</p>
+<a class="amazon-link" href="https://www.amazon.com/Goddesses-Color-Coloring-Learning-Athena/dp/B0GNRH8NLS">View on Amazon</a>
+</div>
+<div class="book">
+<h3>The Secret Princess</h3>
+<img src="the-secret-princess.jpg"/>
+<p>The Secret Princess tells the story of a young girl with a homemade crown who discovers courage, kindness, and the magic of imagination.</p>
+<a class="amazon-link" href="https://www.amazon.com/dp/B0H23M6SLR">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Jimmy Javelina's Ranch Life</h3>
+<img src="jimmy-javelina.jpg"/>
+<p>Jimmy Javelina’s Ranch Life follows Jimmy as he explores ranch adventures, meets new friends, and learns important lessons about nature and community.</p>
+<a class="amazon-link" href="https://www.amazon.com/dp/B0G3H6W99V">View on Amazon</a>
+</div>
+<div class="book">
+<h3>Mother Goose Again</h3>
+<img src="mother-goose-again.jpg"/>
+<p>Mother Goose Again brings classic rhymes to life with fresh illustrations and playful interpretations that delight both children and adults.</p>
+<a class="amazon-link" href="https://www.amazon.com/Mother-Goose-Again-Lets-Rhymes/dp/B0GW8CQYY7/ref=sr_1_1">View on Amazon</a>
+</div>
+<div class="book"><h3>Mother Goose of Norway</h3><img alt="Mother Goose of Norway cover" src="norsekdp.jpg"/><p>Far to the north, where the Northern Lights dance across the sky and the sea winds curl around the fjords, Mother Goose gathers a new collection of rhymes. Filled with forest animals, mountain adventures, and touches of Norwegian folklore, these verses invite young readers to explore one of the world's most beautiful lands through rhythm, imagination, and fun.</p><a class="amazon-link" href="https://www.amazon.com/Mother-Goose-Norway-Nan-Braat/dp/B0HVFG1MTR" rel="noopener noreferrer" target="_blank">View on Amazon</a></div><div class="book"><h3>Mother Goose of Scotland</h3><img alt="Mother Goose of Scotland cover" src="Scotlandkdp.jpg"/><p>Journey through the enchanting landscapes of Scotland with beloved Mother Goose classics and new rhymes inspired by the remarkable animals of the Scottish countryside. Thirty-one rhymes in vivid color! A wonderful bedtime favorite for children of all ages.</p><a class="amazon-link" href="https://www.amazon.com/Mother-Goose-Scotland-Nan-Braat/dp/B0HVZZBNB2" rel="noopener noreferrer" target="_blank">View on Amazon</a></div><div class="book"><h3>Mother Goose of the Southwest</h3><img alt="Mother Goose of the Southwest cover" src="swminicover.jpg"/><p>Mother Goose of the Southwest brings a desert twist to the classic nursery rhymes children have loved for generations. This collection combines traditional Mother Goose favorites with original rhymes inspired by the animals, landscapes, and traditions of the American Southwest. Filled with colorful illustrations and playful verse, it's a fun read-aloud book for children and families.</p><a class="amazon-link" href="https://www.amazon.com/Mother-Goose-Southwest-Braat-Sage/dp/B0HT8T1V75" rel="noopener noreferrer" target="_blank">View on Amazon</a></div></body>
+</html>
